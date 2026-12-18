@@ -1,0 +1,53 @@
+{
+ "sender_counts": {
+  "1DA11mPS": 58453,
+  "17dcMo4V": 40201,
+  "1GZkujBR": 31569,
+  "1NKi9AK5": 14763,
+  "1AEoiHYZ": 3096,
+  "1KZKcvx4": 961
+ },
+ "receiver_counts": {
+  "1DiCeTjB": 56311,
+  "1SYSTEMQ": 36656,
+  "18e372GN": 29460,
+  "1BonuSr7": 15122,
+  "1CLag5cd": 8641,
+  "1Lc7xTpP": 2780,
+  "1": 73
+ },
+ "sender_x_label": {
+  "A": {
+   "17dcMo4V": 12438,
+   "1AEoiHYZ": 1197,
+   "1DA11mPS": 10540,
+   "1GZkujBR": 18374,
+   "1KZKcvx4": 0,
+   "1NKi9AK5": 12
+  },
+  "S": {
+   "17dcMo4V": 14343,
+   "1AEoiHYZ": 1899,
+   "1DA11mPS": 31999,
+   "1GZkujBR": 2427,
+   "1KZKcvx4": 961,
+   "1NKi9AK5": 14751
+  },
+  "SS": {
+   "17dcMo4V": 13420,
+   "1AEoiHYZ": 0,
+   "1DA11mPS": 15914,
+   "1GZkujBR": 10768,
+   "1KZKcvx4": 0,
+   "1NKi9AK5": 0
+  }
+ },
+ "window_label_purity_mean": 0.957229117745723,
+ "window_all_same_frac": 0.9077490774907749,
+ "adjacent_same_label": 0.9946525140564405,
+ "adjacent_same_family": 0.9978932113095638,
+ "adjacent_same_sender": 0.9974168355228727,
+ "label_runs": 798,
+ "duplicate_feature_rows": 108688,
+ "feature_vectors_multi_label": 1439
+}

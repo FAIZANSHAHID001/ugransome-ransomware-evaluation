@@ -1,0 +1,26 @@
+features: 27 ['Time', 'Clusters', 'BTC', 'USD', 'Netflow_Bytes', 'Port', 'Protcol=ICMP', 'Protcol=TCP', 'Protcol=UDP', 'Flag=A', 'Flag=AF', 'Flag=AP', 'Flag=APRSF', 'Flag=APS', 'Flag=APSF', 'Flag=ARF', 'Flag=ASF', 'Flag=R', 'Threats=Blacklist', 'Threats=Bonet', 'Threats=DoS', 'Threats=NerisBonet', 'Threats=Port Scanning', 'Threats=SSH', 'Threats=Scan', 'Threats=Spam', 'Threats=UDP Scan']
+record_random/majority                                  acc=0.4454 macroF1=0.2054
+record_random/logreg                                    acc=0.8444 macroF1=0.8391
+record_random/random_forest                             acc=0.9765 macroF1=0.9756
+record_random/xgboost                                   acc=0.9758 macroF1=0.9749
+record_order/majority                                   acc=0.4116 macroF1=0.1944
+record_order/logreg                                     acc=0.8165 macroF1=0.8188
+record_order/random_forest                              acc=0.9569 macroF1=0.9602
+record_order/xgboost                                    acc=0.9296 macroF1=0.9336
+sender_out/17dcMo4V/random_forest                       acc=0.6770 macroF1=0.6773
+sender_out/1AEoiHYZ/random_forest                       acc=0.9603 macroF1=0.6389
+sender_out/1DA11mPS/random_forest                       acc=0.9209 macroF1=0.8927
+sender_out/1GZkujBR/random_forest                       acc=0.9765 macroF1=0.9592
+sender_out/1NKi9AK5/random_forest                       acc=1.0000 macroF1=1.0000
+family_out/Locky/random_forest                          acc=0.9530 macroF1=0.9496
+family_out/SamSam/random_forest                         acc=0.9222 macroF1=0.9165
+family_out/WannaCry/random_forest                       acc=0.9973 macroF1=0.9974
+family_out/JigSaw/random_forest                         acc=0.9823 macroF1=0.9833
+family_out/Flyper/random_forest                         acc=0.9889 macroF1=0.9886
+ablation_features/numeric_only/random_forest            acc=0.9788 macroF1=0.9784
+ablation_features/onehot_only/random_forest             acc=0.8373 macroF1=0.8341
+ablation_features/no_threats/random_forest              acc=0.9787 macroF1=0.9782
+ablation_features/no_flag/random_forest                 acc=0.9765 macroF1=0.9756
+ablation_features/no_btc_usd/random_forest              acc=0.9720 macroF1=0.9706
+ablation_features/no_clusters/random_forest             acc=0.9766 macroF1=0.9757
+wrote results/results_tabular.json

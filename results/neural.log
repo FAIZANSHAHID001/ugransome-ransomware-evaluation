@@ -1,0 +1,74 @@
+random_window/transformer/seed0                         acc=0.9737 macroF1=0.9732
+random_window/transformer/seed1                         acc=0.9715 macroF1=0.9710
+random_window/transformer/seed2                         acc=0.9685 macroF1=0.9679
+random_window/lstm/seed0                                acc=0.9718 macroF1=0.9713
+order/transformer/seed0                                 acc=0.9146 macroF1=0.9189
+order/transformer/seed1                                 acc=0.9016 macroF1=0.9063
+order/transformer/seed2                                 acc=0.9087 macroF1=0.9137
+order/lstm/seed0                                        acc=0.9448 macroF1=0.9474
+order/window1_mlp/seed0                                 acc=0.8997 macroF1=0.9051
+order/window5_transformer_mean/seed0                    acc=0.9317 macroF1=0.9330
+order/window20_transformer_mean/seed0                   acc=0.9443 macroF1=0.9464
+record_random/window1_mlp/seed0                         acc=0.9672 macroF1=0.9668
+order/hybrid_fair/seed0                                 acc=0.9084 macroF1=0.9133
+order/hybrid_fair/seed1                                 acc=0.9134 macroF1=0.9179
+order/hybrid_fair/seed2                                 acc=0.9149 macroF1=0.9193
+{
+ "17dcMo4V": {
+  "n_records": 40201,
+  "majority": "S",
+  "majority_share": 0.3568,
+  "distribution": {
+   "S": 0.3568,
+   "SS": 0.3338,
+   "A": 0.3094
+  }
+ },
+ "1AEoiHYZ": {
+  "n_records": 3096,
+  "majority": "S",
+  "majority_share": 0.6134,
+  "distribution": {
+   "S": 0.6134,
+   "A": 0.3866
+  }
+ },
+ "1DA11mPS": {
+  "n_records": 58453,
+  "majority": "S",
+  "majority_share": 0.5474,
+  "distribution": {
+   "S": 0.5474,
+   "SS": 0.2723,
+   "A": 0.1803
+  }
+ },
+ "1GZkujBR": {
+  "n_records": 31569,
+  "majority": "A",
+  "majority_share": 0.582,
+  "distribution": {
+   "A": 0.582,
+   "SS": 0.3411,
+   "S": 0.0769
+  }
+ },
+ "1KZKcvx4": {
+  "n_records": 961,
+  "majority": "S",
+  "majority_share": 1.0,
+  "distribution": {
+   "S": 1.0
+  }
+ },
+ "1NKi9AK5": {
+  "n_records": 14763,
+  "majority": "S",
+  "majority_share": 0.9992,
+  "distribution": {
+   "S": 0.9992,
+   "A": 0.0008
+  }
+ }
+}
+wrote results/results_neural.json
